@@ -1,1 +1,1 @@
-uml-tikz is a package to create uml diagramms with LaTeX in an easy way. It is based on tikz and tcolorbox. There
+uml-tikz is a package to create uml diagramms with LaTeX in an easy way. It is based on tikz and tcolorbox. The package tries to make the positioning of the classes as easy as possible.
